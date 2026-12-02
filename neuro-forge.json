@@ -3,8 +3,8 @@
         "neuro-forge": {
             "directory": "/drf/neuro-forge/public",
             "ssh": {
-                "destination": "neuroforge@brainvisa.info",
-                "directory": "/var/www/html/neuro-forge"
+                "destination": "brainvisa@brainvisa.info",
+                "directory": "/brainvisa.info/neuro-forge"
             }
         },
         "brainvisa-cea": {
